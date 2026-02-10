@@ -1,0 +1,86 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuStyle.uss?fileID=7433441132597879392&amp;guid=d0a4c429364a46f4285ff3fea083e0a5&amp;type=3#MainMenuStyle" />
+    <ui:VisualElement name="Full" style="flex-grow: 1; flex-direction: row-reverse;">
+        <ui:VisualElement name="EscMenuContainer" style="flex-grow: 1; position: relative; width: 60%; height: 100%;">
+            <ui:Button name="PauseButton" style="width: 70px; height: 70px; align-self: flex-end; background-image: url(&quot;project://database/Assets/Sprites/Pauza.png?fileID=2800000&amp;guid=59b0531088489574b8405e99f97c8b5b&amp;type=3#Pauza&quot;); -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgba(188, 188, 188, 0); padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; margin-top: 10px; margin-right: 10px; margin-bottom: 0; margin-left: 0; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgba(149, 149, 149, 0); border-right-color: rgba(149, 149, 149, 0); border-top-color: rgba(149, 149, 149, 0); border-bottom-color: rgba(149, 149, 149, 0);" />
+            <ui:VisualElement name="PauseMenu" enabled="true" class="overlay-container" style="display: none;">
+                <ui:Label text="Пауза" class="overlay-header" style="font-size: 127px;" />
+                <ui:VisualElement name="ButtonsContainer" style="flex-grow: 1; align-self: center; justify-content: flex-start; margin-top: 79px;">
+                    <ui:Button text="Продолжить" name="ResumeButton" class="button" />
+                    <ui:Button text="Настройки" name="SettingsButton" class="button" />
+                    <ui:Button text="В главное меню" name="MainMenuButton" class="button" />
+                </ui:VisualElement>
+                <ui:VisualElement name="SettingsContainer" enabled="true" class="overlay-container" style="display: none;">
+                    <ui:Label text="Настройки" name="SettingsHeader" class="overlay-header" />
+                    <ui:ScrollView name="SettingsScrollView" class="settings-scroll">
+                        <ui:VisualElement name="SettingsContent" class="settings-content">
+                            <ui:VisualElement name="ScreenSettings" class="settings-section">
+                                <ui:Label text="Настройки экрана" class="settings-section-title" />
+                                <ui:VisualElement name="ResolutionContainer" class="settings-row">
+                                    <ui:Label text="Разрешение:" class="settings-label" />
+                                    <ui:DropdownField name="ResolutionDropdown" class="settings-dropdown" />
+                                </ui:VisualElement>
+                                <ui:VisualElement name="FullscreenContainer" class="settings-row">
+                                    <ui:Label text="Режим:" class="settings-label" />
+                                    <ui:DropdownField name="FullscreenDropdown" class="settings-dropdown" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement name="AudioSettings" class="settings-section">
+                                <ui:Label text="Настройки звука" class="settings-section-title" />
+                                <ui:VisualElement name="MusicContainer" class="settings-row">
+                                    <ui:Label text="Музыка:" class="settings-label" />
+                                    <ui:Slider name="MusicSlider" low-value="0" high-value="100" value="50" class="settings-slider" />
+                                    <ui:Label text="50%" name="MusicValueLabel" class="settings-value-label" />
+                                </ui:VisualElement>
+                                <ui:VisualElement name="EffectsContainer" class="settings-row">
+                                    <ui:Label text="Эффекты:" class="settings-label" />
+                                    <ui:Slider name="EffectsSlider" low-value="0" high-value="100" value="50" class="settings-slider" />
+                                    <ui:Label text="50%" name="EffectsValueLabel" class="settings-value-label" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                    <ui:Button text="Назад" name="BackSettingsButton" class="back-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Editor" style="flex-grow: 1; width: 40%; height: 100%; align-self: auto; flex-direction: row;">
+            <ui:VisualElement name="EditorContainer" class="editor-container" style="position: relative; height: 100%; width: 100%; background-color: rgb(0, 0, 0);">
+                <ui:VisualElement name="Toolbar" class="toolbar" style="align-self: auto; align-items: stretch; justify-content: flex-start; align-content: auto; height: 10%; flex-direction: row;">
+                    <ui:Label text="Редактор кода" style="color: rgb(255, 255, 255); font-size: 34px; -unity-text-align: middle-left; -unity-font-style: bold;" />
+                    <ui:VisualElement style="flex-grow: 1; flex-direction: row-reverse; align-self: center; padding-right: 15px;">
+                        <ui:Button text="▶ Play" name="PlayButton" class="toolbar-button play-button" style="width: 80px; height: 80px;" />
+                        <ui:Button text="⏹ Stop" name="StopButton" class="toolbar-button stop-button" style="width: 80px; height: 80px;" />
+                        <ui:Button text="ℹ Info" name="InfoButton" class="toolbar-button info-button" style="width: 80px; height: 80px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="EditorContent" class="editor-content" style="height: 90%;">
+                    <ui:VisualElement name="CodeEditorPanel" class="code-editor-panel" style="height: 70%; font-size: 25px;">
+                        <ui:TextField name="CodeEditor" multiline="true" class="code-editor" style="height: 100%; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); color: rgb(0, 0, 0);" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="ConsolePanel" class="console-panel" style="height: 30%;">
+                        <ui:Label text="Консоль" name="Label" class="console-header" style="color: rgb(255, 255, 255);" />
+                        <ui:ScrollView name="ConsoleScrollView" class="console-scroll-view" style="color: rgb(255, 255, 255);">
+                            <ui:Label name="ConsoleText" text="=== Python Console ===\n" class="console-text" />
+                        </ui:ScrollView>
+                        <ui:TextField name="ConsoleInputField" multiline="false" class="console-input" style="display: none; background-color: rgba(51, 51, 51, 0.8); color: rgb(0, 0, 0); border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-color: rgb(100, 100, 100); padding-top: 5px; padding-right: 5px; padding-bottom: 5px; padding-left: 5px; margin-top: 5px; margin-right: 0; margin-bottom: 0; margin-left: 0;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="ReferenceBookContainer" enabled="true" class="reference-overlay" style="display: none; position: absolute; height: 70%; width: 120%; margin-top: 17%; margin-bottom: 25%; margin-left: 110%; margin-right: 0%; background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom-right-radius: 5px; border-bottom-left-radius: 5px; top: 0%; left: 0%;">
+                <ui:Label text="Справочник" class="reference-header" style="font-size: 25px; -unity-text-align: middle-center;" />
+                <ui:VisualElement style="flex-grow: 1; flex-direction: row;">
+                    <ui:VisualElement name="ChaptersNavigation" class="chapters-navigation" style="height: 100%; width: 30%; flex-direction: column;">
+                        <ui:ScrollView name="ChaptersScrollView" class="chapters-scroll-view">
+                            <ui:VisualElement name="ChaptersList" class="chapters-list" />
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+                    <ui:ScrollView name="ReferenceContentScrollView" class="reference-content-scroll" style="height: 100%; width: 70%;">
+                        <ui:VisualElement name="ReferenceContent" class="reference-content" />
+                    </ui:ScrollView>
+                </ui:VisualElement>
+                <ui:Button text="✕ Закрыть" name="CloseReferenceButton" class="close-reference-button" style="background-color: rgb(91, 90, 90); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

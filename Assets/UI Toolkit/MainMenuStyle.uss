@@ -1,0 +1,504 @@
+:root {
+}
+
+.header {
+    width: auto;
+    font-size: 127px;
+    -unity-text-align: middle-center;
+    margin-top: 10px;
+    margin-bottom: 26px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+}
+
+.button:hover {
+    height: 130px;
+    width: 610px;
+    font-size: 44px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    align-self: center;
+    justify-content: flex-start;
+    margin-top: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(75, 75, 75);
+}
+
+.button {
+    height: 110px;
+    width: 600px;
+    font-size: 44px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    align-self: center;
+    justify-content: flex-start;
+    margin-top: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(75, 75, 75);
+    transition-duration: 60ms;
+}
+
+.overlay-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(55, 55, 55);
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+}
+
+.overlay-header {
+    font-size: 70px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.levels-scroll {
+    width: 80%;
+    height: 60%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.levels-list {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.level-button {
+    height: 100px;
+    width: 700px;
+    font-size: 40px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(91, 90, 90);
+}
+
+.level-button:hover {
+    height: 110px;
+    width: 710px;
+    font-size: 40px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(75, 75, 75);
+}
+
+.back-button:hover {
+    height: 80px;
+    width: 310px;
+    font-size: 37px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    background-color: rgb(75, 75, 75);
+}
+
+.back-button {
+    height: 70px;
+    width: 300px;
+    font-size: 37px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    background-color: rgb(75, 75, 75);
+    color: rgb(255, 255, 255);
+    -unity-background-image-tint-color: rgb(91, 90, 90);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.level-info-content {
+    width: 80%;
+    align-items: center;
+    padding: 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.level-info-number {
+    font-size: 60px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-bottom: 20px;
+}
+
+.level-info-name {
+    font-size: 50px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-bottom: 30px;
+}
+
+.level-info-description {
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: rgb(25, 25, 25);
+}
+
+.level-info-buttons {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.level-info-buttons .button {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.level-info-buttons .back-button {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.settings-scroll {
+    width: 80%;
+    height: 70%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.settings-content {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.settings-section {
+    width: 90%;
+    margin-bottom: 40px;
+    padding: 30px;
+    background-color: rgb(15, 15, 15);
+}
+
+.settings-section-title {
+    font-size: 45px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-bottom: 25px;
+}
+
+.settings-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.settings-label {
+    font-size: 32px;
+    width: 200px;
+    -unity-text-align: upper-left;
+}
+
+.settings-dropdown {
+    flex-grow: 1;
+    height: 50px;
+    font-size: 28px;
+    margin-left: 20px;
+    color: rgb(0, 0, 0);
+}
+
+.settings-slider {
+    flex-grow: 1;
+    height: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.settings-value-label {
+    font-size: 28px;
+    width: 80px;
+    -unity-text-align: middle-center;
+}
+
+:root {
+}
+
+.editor-container {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    background-color: rgb(25, 25, 25);
+}
+
+.toolbar {
+    flex-direction: row;
+    height: 50px;
+    background-color: rgb(35, 35, 35);
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    align-items: center;
+}
+
+.toolbar-button {
+    height: 40px;
+    min-width: 100px;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-right: 10px;
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+}
+
+.play-button {
+    background-color: rgb(50, 150, 50);
+    color: rgb(255, 255, 255);
+}
+
+.play-button:hover {
+    background-color: rgb(70, 170, 70);
+}
+
+.stop-button {
+    background-color: rgb(150, 50, 50);
+    color: rgb(255, 255, 255);
+}
+
+.stop-button:hover {
+    background-color: rgb(170, 70, 70);
+}
+
+.info-button {
+    background-color: rgb(50, 50, 150);
+    color: rgb(255, 255, 255);
+}
+
+.info-button:hover {
+    background-color: rgb(70, 70, 170);
+}
+
+.editor-content {
+    flex-grow: 1;
+    flex-direction: column;
+}
+
+.code-editor-panel {
+    flex-grow: 1;
+    min-height: 300px;
+    margin: 5px;
+    background-color: rgb(18, 18, 18);
+    border-width: 2px;
+    border-color: rgb(50, 50, 50);
+}
+
+.code-editor {
+    width: 100%;
+    height: 100%;
+    -unity-font-size: 16px;
+    color: rgb(220, 220, 220);
+    background-color: rgb(18, 18, 18);
+    border-width: 0;
+    padding: 10px;
+    white-space: normal;
+}
+
+.console-panel {
+    height: 200px;
+    margin: 5px;
+    background-color: rgb(15, 15, 15);
+    border-width: 2px;
+    border-color: rgb(50, 50, 50);
+    flex-direction: column;
+}
+
+.console-header {
+    height: 30px;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    padding-left: 10px;
+    padding-top: 5px;
+    background-color: rgb(30, 30, 30);
+    color: rgb(255, 255, 255);
+}
+
+.console-scroll-view {
+    flex-grow: 1;
+    background-color: rgb(10, 10, 10);
+}
+
+.console-text {
+    -unity-font-size: 14px;
+    color: rgb(200, 200, 200);
+    white-space: normal;
+    padding: 10px;
+}
+
+.reference-overlay {
+    position: absolute;
+    width: 90%;
+    height: 90%;
+    top: 5%;
+    left: 5%;
+    background-color: rgb(40, 40, 40);
+    border-width: 3px;
+    border-color: rgb(100, 100, 100);
+    flex-direction: column;
+    padding: 20px;
+}
+
+.reference-header {
+    font-size: 50px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-bottom: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.chapters-navigation {
+    flex-grow: 1;
+    margin-bottom: 15px;
+    background-color: rgb(30, 30, 30);
+    border-width: 2px;
+    border-color: rgb(60, 60, 60);
+    flex-direction: column;
+}
+
+.chapters-scroll-view {
+    width: 100%;
+    height: 100%;
+}
+
+.chapters-list {
+    flex-direction: column;
+    padding: 5px;
+    align-items: stretch;
+}
+
+.chapter-button {
+    width: 97%;
+    min-width: 200px;
+    height: auto;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+    background-color: rgb(60, 60, 60);
+    color: rgb(255, 255, 255);
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+}
+
+.chapter-button:hover {
+    background-color: rgb(80, 80, 80);
+}
+
+.chapter-button.active {
+    background-color: rgb(50, 50, 150);
+    border-color: rgb(100, 150, 255);
+}
+
+.reference-content-scroll {
+    flex-grow: 1;
+    background-color: rgb(25, 25, 25);
+    border-width: 2px;
+    border-color: rgb(60, 60, 60);
+}
+
+.reference-content {
+    flex-direction: column;
+    padding: 20px;
+}
+
+.reference-item {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: rgb(20, 20, 20);
+    border-width: 2px;
+    border-color: rgb(50, 50, 50);
+}
+
+.reference-item-name {
+    font-size: 24px;
+    -unity-font-style: bold;
+    color: rgb(100, 150, 255);
+    margin-bottom: 10px;
+}
+
+.reference-item-description {
+    font-size: 18px;
+    color: rgb(220, 220, 220);
+    white-space: normal;
+    margin-bottom: 15px;
+}
+
+.reference-item-code {
+    font-size: 16px;
+    color: rgb(150, 200, 150);
+    white-space: normal;
+    padding: 10px;
+    background-color: rgb(15, 15, 15);
+    border-width: 1px;
+    border-color: rgb(40, 40, 40);
+}
+
+.close-reference-button {
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    margin-top: 15px;
+    align-self: center;
+    background-color: rgb(75, 75, 75);
+    color: rgb(255, 255, 255);
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+}
+
+.close-reference-button:hover {
+    background-color: rgb(95, 95, 95);
+}
+
+.horizontal-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.vertical-container {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.center-horizontal {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.space-between {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.space-around {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}

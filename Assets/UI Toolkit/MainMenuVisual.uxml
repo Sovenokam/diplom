@@ -1,0 +1,62 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuStyle.uss?fileID=7433441132597879392&amp;guid=d0a4c429364a46f4285ff3fea083e0a5&amp;type=3#MainMenuStyle" />
+    <ui:VisualElement name="MainContainer" enabled="true" style="flex-grow: 1;">
+        <ui:Label text="Главное меню" name="Header" class="header" style="margin-top: 135px; margin-left: 0;" />
+        <ui:VisualElement name="ButtonsContainer" style="flex-grow: 1; align-self: center; justify-content: flex-start; margin-bottom: 0; margin-top: 79px;">
+            <ui:Button text="Играть" name="StartGameButton" class="button" />
+            <ui:Button text="Настройки" name="SettingsGameButton" tabindex="1" class="button" />
+            <ui:Button text="Выйти" name="OutGameButton" tabindex="2" enabled="true" class="button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="LevelsContainer" enabled="true" class="overlay-container" style="display: none;">
+            <ui:Label text="Выбор уровня" name="LevelsHeader" class="overlay-header" />
+            <ui:ScrollView name="LevelsScrollView" class="levels-scroll">
+                <ui:VisualElement name="LevelsList" class="levels-list" />
+            </ui:ScrollView>
+            <ui:Button text="Назад" name="BackLevelButton" class="back-button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="LevelInfoContainer" enabled="true" class="overlay-container" style="display: none;">
+            <ui:Label text="Информация об уровне" name="LevelInfoHeader" class="overlay-header" />
+            <ui:VisualElement name="LevelInfoContent" class="level-info-content">
+                <ui:Label text="Уровень 1" name="LevelInfoNumber" class="level-info-number" />
+                <ui:Label text="Название уровня" name="LevelInfoName" class="level-info-name" />
+                <ui:Label text="Описание уровня будет здесь" name="LevelInfoDescription" class="level-info-description" style="white-space: normal;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="LevelInfoButtons" class="level-info-buttons" style="width: 100%; height: 337px; align-items: center; justify-content: center; align-self: center; align-content: center;">
+                <ui:Button text="Начать" name="StartLevelButton" class="button" style="width: 600px; height: 110px;" />
+                <ui:Button text="Назад" name="BackLevelInfoButton" class="back-button" style="align-self: auto; align-items: center; bottom: -35px; left: 11px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="SettingsContainer" enabled="true" class="overlay-container" style="display: none;">
+            <ui:Label text="Настройки" name="SettingsHeader" class="overlay-header" />
+            <ui:ScrollView name="SettingsScrollView" class="settings-scroll">
+                <ui:VisualElement name="SettingsContent" class="settings-content">
+                    <ui:VisualElement name="ScreenSettings" class="settings-section">
+                        <ui:Label text="Настройки экрана" class="settings-section-title" />
+                        <ui:VisualElement name="ResolutionContainer" class="settings-row" style="-unity-font-style: bold;">
+                            <ui:Label text="Разрешение:" class="settings-label" />
+                            <ui:DropdownField name="ResolutionDropdown" class="settings-dropdown" style="color: rgb(0, 0, 0);" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="FullscreenContainer" class="settings-row" style="-unity-font-style: bold;">
+                            <ui:Label text="Режим:" class="settings-label" />
+                            <ui:DropdownField name="FullscreenDropdown" class="settings-dropdown" style="color: rgb(0, 0, 0);" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="AudioSettings" class="settings-section">
+                        <ui:Label text="Настройки звука" class="settings-section-title" />
+                        <ui:VisualElement name="MusicContainer" class="settings-row">
+                            <ui:Label text="Музыка:" class="settings-label" />
+                            <ui:Slider name="MusicSlider" low-value="0" high-value="100" value="50" enabled="true" class="settings-slider" />
+                            <ui:Label text="50%" name="MusicValueLabel" class="settings-value-label" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="EffectsContainer" class="settings-row">
+                            <ui:Label text="Эффекты:" class="settings-label" />
+                            <ui:Slider name="EffectsSlider" low-value="0" high-value="100" value="50" class="settings-slider" />
+                            <ui:Label text="50%" name="EffectsValueLabel" class="settings-value-label" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:Button text="Назад" name="BackSettingsButton" class="back-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
